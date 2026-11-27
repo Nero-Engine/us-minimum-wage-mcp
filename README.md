@@ -1,5 +1,7 @@
 # US Minimum Wage by Address and Date
 
+[![US Minimum Wage by Address and Date MCP connector](https://glama.ai/mcp/connectors/io.github.Nero-Engine/us-minimum-wage/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Nero-Engine/us-minimum-wage)
+
 Legal US minimum wage and tipped wage for any address, city, county or state on any date. Sourced.
 
 **Endpoint:** `https://us-minimum-wage.nerolabs.workers.dev/mcp` (MCP, Streamable HTTP)
@@ -21,6 +23,7 @@ Legal US minimum wage and tipped wage for any address, city, county or state on 
 - **Claude (web or desktop):** Settings, Connectors, Add custom connector, paste the endpoint.
 - **ChatGPT:** Settings, Apps and connectors, Advanced settings, switch on Developer mode, then Create, paste the endpoint, No authentication.
 - **Claude Code:** `claude mcp add --transport http us-minimum-wage https://us-minimum-wage.nerolabs.workers.dev/mcp`
+- **Cline:** add `"us-minimum-wage": { "type": "streamableHttp", "url": "https://us-minimum-wage.nerolabs.workers.dev/mcp" }` under `mcpServers` in cline_mcp_settings.json (see llms-install.md).
 - **Gemini CLI:** `gemini extensions install https://github.com/Nero-Engine/us-minimum-wage-mcp`
 - **Cursor, VS Code, Windsurf and others:**
 
