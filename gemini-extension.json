@@ -1,0 +1,12 @@
+{
+  "name": "us-minimum-wage",
+  "version": "1.1.0",
+  "description": "Legal US minimum wage and tipped wage for any address, city, county or state on any date. Sourced.",
+  "mcpServers": {
+    "us-minimum-wage": {
+      "httpUrl": "https://us-minimum-wage.nerolabs.workers.dev/mcp",
+      "timeout": 30000
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

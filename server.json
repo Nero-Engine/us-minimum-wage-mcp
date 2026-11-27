@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Nero-Engine/us-minimum-wage",
+  "title": "US Minimum Wage by Address and Date",
+  "description": "Legal US minimum wage and tipped wage for any address, city, county or state on any date. Sourced.",
+  "version": "1.1.0",
+  "repository": {
+    "url": "https://github.com/Nero-Engine/us-minimum-wage-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://us-minimum-wage.nerolabs.workers.dev/docs",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://us-minimum-wage.nerolabs.workers.dev/mcp"
+    }
+  ]
+}
